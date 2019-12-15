@@ -1,2 +1,2 @@
 Welcome to the LearnWebhookTest wiki!
-Just testing
+Just testing.
